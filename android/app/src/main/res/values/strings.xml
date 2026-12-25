@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pemutar Musik</string>
+    <string name="setup_title">Musik Anda, di HP Anda</string>
+    <string name="setup_body">Izinkan akses ke file audio supaya aplikasi bisa menampilkan dan memutar lagu yang tersimpan di HP ini. Aplikasi ini tidak memakai internet.</string>
+    <string name="setup_allow">Izinkan akses</string>
+    <string name="denied_body">Akses ke file audio belum diizinkan, jadi lagu tidak bisa ditampilkan.</string>
+    <string name="open_settings">Buka pengaturan</string>
+    <string name="scanning">Memindai lagu…</string>
+    <string name="empty_title">Belum ada lagu</string>
+    <string name="empty_body">Salin file musik ke folder Music di HP, lalu pindai ulang.</string>
+    <string name="scan_failed">Pemindaian gagal. Coba lagi.</string>
+    <string name="rescan">Pindai ulang</string>
+    <string name="songs">Lagu</string>
+    <plurals name="song_count">
+        <item quantity="other">%d lagu</item>
+    </plurals>
+    <string name="unknown_artist">Artis tidak dikenal</string>
+    <string name="play">Putar</string>
+    <string name="pause">Jeda</string>
+    <string name="next">Berikutnya</string>
+    <string name="previous">Sebelumnya</string>
+    <string name="close">Tutup</string>
+    <string name="position">Posisi lagu</string>
+</resources>

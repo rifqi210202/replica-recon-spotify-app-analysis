@@ -12,7 +12,7 @@ one SQLite database and no server, account or internet access.
 | --- | --- | --- |
 | app | Kotlin, native Android | the hard part is background audio, and Android's own media library is made for it |
 | UI | Jetpack Compose + Navigation | one language, little code for lists, sheets and drag gestures |
-| playback | Media3: ExoPlayer in a `MediaLibraryService` | background play, notification, lock screen and headset buttons; the same service later serves Android Auto |
+| playback | Media3: ExoPlayer in a `MediaLibraryService` | background play, notification, lock screen and headset buttons; the same service later serves Android Auto. Version 0.1 uses the simpler `MediaSessionService`; switch in 2a, with resume |
 | music source | Android `MediaStore` | the system already scans files and reads tags; no parser of our own |
 | database | SQLite through Room | typed queries, live updates to the UI, tested migrations |
 | background work | coroutines; WorkManager for the daily cleanup | nothing needs an exact time |
