@@ -1,0 +1,69 @@
+feature,area,priority,original,clone,notes
+Grant access to audio files on the device,library setup,must,yes,no,Original: Settings and privacy > Apps and devices > Local audio files. Yours: first-run step
+Scan device and read tags (title artist album track no. cover),library setup,must,yes,no,Original does this for Local Files only; for yours it is the whole catalogue
+Rescan when files are added changed or removed,library setup,must,yes,no,Original's behaviour not documented; needed because files are your only catalogue
+Artists and albums built from file tags,library setup,must,yes,no,Original gets these from its catalogue
+Play and pause,playback,must,yes,no,
+Skip next and previous,playback,must,yes,no,
+Seek within a track,playback,must,yes,no,
+Background playback with notification and lock screen controls,playback,must,yes,no,
+Pause on headphone unplug and yield to calls,playback,must,yes,no,Not in the help pages read; standard Android behaviour
+Play from an album artist playlist or Liked Songs as the context,playback,must,yes,no,Next track follows the context
+Mini player bar on every main screen,playback,must,yes,no,Original calls it the Now Playing bar
+Full Now Playing screen,playback,must,yes,no,
+Shuffle on and off,playback,must,yes,no,
+Repeat off / all / one,playback,must,yes,no,
+Resume last track queue and position after restart,playback,must,yes,no,Not in the help pages read
+Gapless playback,playback,should,yes,no,Free feature in the original
+Crossfade with length slider,playback,should,yes,no,Premium in the original
+Sleep timer,playback,should,yes,no,
+Fewer-repeats shuffle style,playback,could,yes,no,Uses recent play history; Premium in the original
+Volume normalization (loud / normal / quiet),audio,should,yes,no,Premium in the original
+Equalizer with presets and custom bands,audio,should,yes,no,
+Add to queue,queue,must,yes,no,
+View queue,queue,must,yes,no,
+Reorder queue by drag,queue,must,yes,no,
+Remove from queue by swipe,queue,must,yes,no,
+Clear queue,queue,must,yes,no,
+Swipe right on a track to add to queue,queue,should,yes,no,
+Bulk edit the queue,queue,could,yes,no,Added May 2026; Premium in the original
+Reshuffle button,queue,could,yes,no,Added May 2026; Premium in the original
+Your Library list with filters,library,must,yes,no,Playlists / Artists / Albums
+Sort library (recents recently added alphabetical creator),library,must,yes,no,
+Liked Songs,library,must,yes,no,
+Save an album or follow an artist,library,should,yes,no,Saving an album does not like its songs and vice versa
+Search inside Your Library,library,should,yes,no,
+Pin items to the top,library,should,yes,no,
+Grid and list view toggle,library,could,yes,no,
+Create playlist,playlists,must,yes,no,
+Add track to playlist from the track menu,playlists,must,yes,no,
+Remove tracks from playlist,playlists,must,yes,no,
+Reorder playlist tracks by drag,playlists,must,yes,no,Premium in the original
+Rename and delete playlist,playlists,must,yes,no,
+Sort filter and search within a playlist,playlists,should,yes,no,
+Playlist folders (nested),playlists,could,yes,no,On mobile since May 2026
+Playlist history (30 days) and restore,playlists,could,yes,no,
+Recover deleted playlists (90 days),playlists,could,yes,no,Web only in the original
+Turn filtered Liked Songs into a playlist,playlists,could,yes,no,
+Search tracks artists albums and playlists,search,must,yes,no,
+Recent searches,search,should,yes,no,
+Browse by genre,search,should,yes,no,From genre tags; quality depends on your files
+Search operators (artist: album: year: genre:),search,could,yes,no,
+Album page,browse,must,yes,no,
+Artist page,browse,must,yes,no,Name songs and albums; no bios or photos
+Home with recently played and quick picks,home,should,yes,no,Rules over your own play history
+Listening history and most played,home,should,yes,no,
+Synced lyrics from your own lyric files or tags,lyrics,could,yes,no,Original licenses its lyrics
+Android Auto,surfaces,could,yes,no,
+Home screen widget,surfaces,could,yes,no,
+Back up and restore playlists likes and history,data,should,no,no,Added for yours: without an account nothing is stored elsewhere
+Import a folder from a home server or cloud drive,data,could,no,no,Not in the original
+Streaming catalogue of millions of songs,catalogue,must,yes,skip,Licensed from labels and publishers
+Curated and editorial playlists,catalogue,should,yes,skip,Spotify's own content
+Podcasts and audiobooks,catalogue,could,yes,skip,Outside the chosen slice; audiobooks are licensed
+AI DJ / daylist / personalised mixes / Smart Shuffle,discovery,could,yes,skip,Needs Spotify's catalogue and listening data across users
+Blend Jam collaborative playlists and profiles,social,could,yes,skip,Needs Spotify's network of users
+Offline downloads,offline,must,yes,skip,Not needed: your files are already on the device
+Streaming and download quality settings,audio,should,yes,skip,Not needed: files play at their own quality
+Accounts login and Premium billing,account,must,yes,skip,Not needed for a single-user app
+Spotify Connect device switching,surfaces,could,yes,skip,Proprietary protocol and partner deals
